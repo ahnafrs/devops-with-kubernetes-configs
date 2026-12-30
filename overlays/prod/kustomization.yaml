@@ -4,25 +4,25 @@ kind: Kustomization
 namespace: production
 
 resources:
-  - ../../base
-  - todo-backup-cronjob.yaml
+- ../../base
+- todo-backup-cronjob.yaml
 
 patches:
-  - path: configmap-patch.yaml
+- path: configmap-patch.yaml
 
 images:
-  - name: PROJECT/TODO-APP
-    newName: europe-north1-docker.pkg.dev/dwk-gke-519212/dwk-project/todo-app
-    newTag: latest
-  - name: PROJECT/TODO-BACKEND
-    newName: europe-north1-docker.pkg.dev/dwk-gke-519212/dwk-project/todo-backend
-    newTag: latest
-  - name: PROJECT/TODO-CRONJOB
-    newName: europe-north1-docker.pkg.dev/dwk-gke-519212/dwk-project/todo-cronjob
-    newTag: latest
-  - name: PROJECT/TODO-BACKUP
-    newName: europe-north1-docker.pkg.dev/dwk-gke-519212/dwk-project/todo-backup
-    newTag: latest
-  - name: PROJECT/BROADCASTER
-    newName: europe-north1-docker.pkg.dev/dwk-gke-519212/dwk-project/broadcaster
-    newTag: latest
+- name: PROJECT/BROADCASTER
+  newName: europe-north1-docker.pkg.dev/dwk-gke-519212/dwk-project/broadcaster
+  newTag: "4.10"
+- name: PROJECT/TODO-APP
+  newName: europe-north1-docker.pkg.dev/dwk-gke-519212/dwk-project/todo-app
+  newTag: "4.10"
+- name: PROJECT/TODO-BACKEND
+  newName: europe-north1-docker.pkg.dev/dwk-gke-519212/dwk-project/todo-backend
+  newTag: "4.10"
+- name: PROJECT/TODO-BACKUP
+  newName: europe-north1-docker.pkg.dev/dwk-gke-519212/dwk-project/todo-backup
+  newTag: "4.10"
+- name: PROJECT/TODO-CRONJOB
+  newName: europe-north1-docker.pkg.dev/dwk-gke-519212/dwk-project/todo-cronjob
+  newTag: "4.10"
