@@ -1,0 +1,22 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: todo-config
+data:
+  PORT: "3000"
+  BACKEND_URL: "http://todo-backend-svc"
+  IMAGE_PATH: "/usr/src/app/files/image.jpg"
+  IMAGE_URL: "https://picsum.photos/1200"
+  IMAGE_TTL_MS: "600000"
+  MAX_TODO_LENGTH: "140"
+  POSTGRES_HOST: "todo-postgres-svc"
+  POSTGRES_PORT: "5432"
+  POSTGRES_DB: "todos"
+  POSTGRES_USER: "postgres"
+  WIKI_URL: "https://en.wikipedia.org/wiki/Special:Random"
+  NATS_URL: "nats://my-nats.nats.svc.cluster.local:4222"
+  NATS_SUBJECT: "todos"
+  NATS_QUEUE: "broadcaster-workers"
+  WEBHOOK_URL: "https://httpbin.org/post"
+  LOG_ONLY: "false"
+  GCS_BUCKET: "ahnafrs-dwk-backup-519212"
