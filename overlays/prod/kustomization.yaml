@@ -13,16 +13,16 @@ patches:
 images:
 - name: PROJECT/BROADCASTER
   newName: europe-north1-docker.pkg.dev/dwk-gke-519212/dwk-project/broadcaster
-  newTag: "5.2"
+  newTag: "5.3"
 - name: PROJECT/TODO-APP
   newName: europe-north1-docker.pkg.dev/dwk-gke-519212/dwk-project/todo-app
-  newTag: "5.2"
+  newTag: "5.3"
 - name: PROJECT/TODO-BACKEND
   newName: europe-north1-docker.pkg.dev/dwk-gke-519212/dwk-project/todo-backend
-  newTag: "5.2"
+  newTag: "5.3"
 - name: PROJECT/TODO-BACKUP
   newName: europe-north1-docker.pkg.dev/dwk-gke-519212/dwk-project/todo-backup
-  newTag: "5.2"
+  newTag: "5.3"
 - name: PROJECT/TODO-CRONJOB
   newName: europe-north1-docker.pkg.dev/dwk-gke-519212/dwk-project/todo-cronjob
-  newTag: "5.2"
+  newTag: "5.3"
