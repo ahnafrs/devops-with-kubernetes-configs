@@ -4,25 +4,25 @@ kind: Kustomization
 namespace: staging
 
 resources:
-  - ../../base
+- ../../base
 
 patches:
-  - path: configmap-patch.yaml
+- path: configmap-patch.yaml
 
 replicas:
-  - name: broadcaster-dep
-    count: 2
+- count: 2
+  name: broadcaster-dep
 
 images:
-  - name: PROJECT/TODO-APP
-    newName: europe-north1-docker.pkg.dev/dwk-gke-519212/dwk-project/todo-app
-    newTag: latest
-  - name: PROJECT/TODO-BACKEND
-    newName: europe-north1-docker.pkg.dev/dwk-gke-519212/dwk-project/todo-backend
-    newTag: latest
-  - name: PROJECT/TODO-CRONJOB
-    newName: europe-north1-docker.pkg.dev/dwk-gke-519212/dwk-project/todo-cronjob
-    newTag: latest
-  - name: PROJECT/BROADCASTER
-    newName: europe-north1-docker.pkg.dev/dwk-gke-519212/dwk-project/broadcaster
-    newTag: latest
+- name: PROJECT/BROADCASTER
+  newName: europe-north1-docker.pkg.dev/dwk-gke-519212/dwk-project/broadcaster
+  newTag: aa6d21979726661f33ae0cb272c38a594fcb9381
+- name: PROJECT/TODO-APP
+  newName: europe-north1-docker.pkg.dev/dwk-gke-519212/dwk-project/todo-app
+  newTag: aa6d21979726661f33ae0cb272c38a594fcb9381
+- name: PROJECT/TODO-BACKEND
+  newName: europe-north1-docker.pkg.dev/dwk-gke-519212/dwk-project/todo-backend
+  newTag: aa6d21979726661f33ae0cb272c38a594fcb9381
+- name: PROJECT/TODO-CRONJOB
+  newName: europe-north1-docker.pkg.dev/dwk-gke-519212/dwk-project/todo-cronjob
+  newTag: aa6d21979726661f33ae0cb272c38a594fcb9381
